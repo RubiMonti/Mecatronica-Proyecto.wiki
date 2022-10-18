@@ -9,7 +9,7 @@ Iremos subiendo nuevas páginas a medida que avancemos en el proyecto
 * [Blanca Soria Rubio](https://github.com/Blancasr).
 * [Víctor de la Torre Rosa](https://github.com/vdelatorre2019)
 
-![](https://github.com/RubiMonti/Mecatronica-2022-2023/blob/main/Logo-urjc.png?raw=true)
+![](https://github.com/RubiMonti/Mecatronica-Proyecto/blob/main/images/license.png)
 
 # Licencia
-![](https://github.com/RubiMonti/Mecatronica-2022-2023/blob/main/license.png?raw=true)
+![](https://github.com/RubiMonti/Mecatronica-Proyecto/blob/main/images/logo_urjc.png)
